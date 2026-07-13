@@ -1,4 +1,4 @@
-## Hola soy efrenedu / Efren Martínez , Desarrollador enfocado en la Optimización de Sistemas Administrativos y Soluciones de Software Orientadas a la Eficiencia.👋
+## Hola soy efrenedu / Efren Martínez , Desarrollador enfocado en la Optimización de Sistemas Administrativos y Soluciones de Software Orientadas a la Eficiencia.
 
 **Tecnologias y Herramientas**:
 **Lenguajes**:Python, PHP, JavaScript.
